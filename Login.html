@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="signup-contents">
+    <h1>Login In</h1>
+
+        <input type="text" placeholder="Enter Your UserName" class="input-box" id="input3"/><br/>
+        <input type="text" placeholder="Enter Your Password" class="input-box" id="input4"/><br/>
+
+
+       
+        <button class="login-btn" onclick="handleSubmit()">Login</button>
+   
+  </div>
+         
+  <script>
+
+
+   function handleSubmit(){
+ 
+      let loginusername = document.getElementById("input3").value
+      let loginpass = document.getElementById("input4").value
+      let signupuser = localStorage.getItem("username")
+      let signuppass = localStorage.getItem("password")
+
+
+
+      if( loginusername === '' || loginpass === '' ){
+         alert("Pls fill all the fields")
+      }else if(signupuser === loginusername && signuppass === loginpass ){
+        alert("Login Success")
+      }
+      
+      else{
+         alert("Invalid username or password")
+      }
+   }
+  </script>
+   
+</body>
+</html>
