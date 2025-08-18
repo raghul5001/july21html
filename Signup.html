@@ -1,76 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Document</title>
-    <link rel="stylesheet" href="Signup.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Signup.css">
 </head>
-<body class="total">
-
-  <div class="signup-contents">
-    <h1>Sign In</h1>
-        <input type="text" placeholder="Enter Your FirstName" class="input-box" id="input1"/><br/>
-        <input type="text" placeholder="Enter Your LastName" class="input-box" id="input2"/><br/>
-        <input type="text" placeholder="Enter Your UserName" class="input-box" id="input3"/><br/>
-        <input type="text" placeholder="Enter Your Password" class="input-box" id="input4"/><br/>
-        <input type="number" placeholder="Enter Your PhoneNumber" class="input-box" id="input5"/><br/>
-
-       
-        <button class="sign-btn" onclick="handleSubmit()">Sign Up</button>
-   
-  </div>
-         
-<script>
-  function handleSubmit() {
-    let fname = document.getElementById("input1").value.trim();
-    let lname = document.getElementById("input2").value.trim();
-    let username = document.getElementById("input3").value.trim();
-    let pass = document.getElementById("input4").value.trim();
-    let phnumber = document.getElementById("input5").value.trim();
-
- 
-    const nameRegex = /^[A-Za-z]{2,}$/;                        
-    const usernameRegex = /^[A-Za-z0-9_]{4,20}$/;              
-    const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/;
-    const phoneRegex = /^[0-9]{10}$/;                    
-
-  
-    if (!fname || !lname || !username || !pass || !phnumber) {
-      alert("Please fill all the fields.");
-      return;
-    }
-
-   
-    if (!nameRegex.test(fname)) {
-      alert("First name must contain only letters and be at least 2 characters.");
-      return;
-    }
-
-    if (!nameRegex.test(lname)) {
-      alert("Last name must contain only letters and be at least 2 characters.");
-      return;
-    }
-
-    if (!usernameRegex.test(username)) {
-      alert("Username must be 4-20 characters long and can include letters, numbers, and underscores.");
-      return;
-    }
-
-    if (!passwordRegex.test(pass)) {
-      alert("Password must be at least 6 characters long and include at least one letter and one number.");
-      return;
-    }
-
-    if (!phoneRegex.test(phnumber)) {
-      alert("Phone number must be exactly 10 digits.");
-      return;
-    }
-
-    alert("Signup successful!");
-    localStorage.setItem("username", username);
-    localStorage.setItem("password", pass);
-    window.location.href = "Login.html";
-  }
-</script>
-
+<body>
+     <img src="./Images/wallpaper.jpeg" class="wall"/>
+     <h1 class="hlo">Hello</h1>
 </body>
 </html>
